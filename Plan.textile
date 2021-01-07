@@ -9,6 +9,7 @@
 ## See a percentage of each day on another page
 ## Add tasks from the page
 ## Delete tasks from the page
+## Change Order of Tasks
 # Motorcycle
 ## Improve Styling to Web quality
 # Economy Car
