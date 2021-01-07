@@ -7,6 +7,8 @@
 ## Erase data when date changes
 # Moped
 ## See a percentage of each day on another page
+## Add tasks from the page
+## Delete tasks from the page
 # Motorcycle
 ## Improve Styling to Web quality
 # Economy Car
