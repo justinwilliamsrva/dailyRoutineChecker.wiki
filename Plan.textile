@@ -2,9 +2,12 @@
 ## Layout for computer and mobile
 ### Columns and tasks
 # Scooter
-## Save Info to localstorage by date with percentage
-## View saved Info on another page
+## Add Checkmarks
+## Save checks to localstorage 
+## Erase data when date changes
 # Moped
+## See a percentage of each day on another page
+# Motorcycle
 ## Improve Styling to Web quality
 # Economy Car
 ## Use Backend to store data
