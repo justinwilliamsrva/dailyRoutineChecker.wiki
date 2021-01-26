@@ -10,9 +10,9 @@
 ## Add tasks from the page
 ## Delete tasks from the page
 ## Change Order of Tasks
-#250cc Trike Chopper
-##Change database to IndexDB
-##Turn into PWA
+# 250cc Trike Chopper
+## Change database to IndexDB
+## Turn into PWA
 # Motorcycle
 ## Improve Styling to Web quality
 # Economy Car
