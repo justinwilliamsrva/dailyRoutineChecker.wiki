@@ -10,16 +10,15 @@
 ## Add tasks from the page
 ## Delete tasks from the page
 ## Change Order of Tasks
-# 250cc Trike Chopper
-## Change database to IndexDB
-## Turn into PWA
 # Motorcycle
-## Improve Styling to Web quality
+## Turn Into a React App
 # Economy Car
-## Use Backend to store data
+## Improve Styling
 # Luxury Car
-## Turn into a React App
+## Create Mongo DB backend
 # Super Car
-## Turn into React Native App
+## Turn into A PWA for AP Store
+# Car Company
+## Create Site for my APP
 
 
